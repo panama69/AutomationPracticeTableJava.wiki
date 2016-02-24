@@ -1,4 +1,4 @@
-Welcome to the AutomationPracticeTableJava wiki!
+Welcome to the AutomationPracticeTableJava (LeanFT script using Java)
 
 /* Goal as desribed on: http://toolsqa.com/selenium-webdriver/handle-dynamic-webtables-in-selenium-webdriver/
  * 
